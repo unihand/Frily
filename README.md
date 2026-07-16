@@ -76,10 +76,4 @@ Frily 是一个在 Mac 上本地运行的 AI 助手。所有推理在设备上�
 
 ---
 
-## 许可证
-
-MIT
-
----
-
 [GitHub](https://github.com/YOUR_USERNAME/frily) · [官网](https://www.frily.work)
