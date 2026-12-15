@@ -1,11 +1,14 @@
 import { Navbar } from '@/components/navbar';
 import { HeroSection } from '@/components/hero';
 import { FeaturesSection } from '@/components/features';
+import { HowItWorks } from '@/components/how-it-works';
+import { PricingSection } from '@/components/pricing';
+import { FaqSection } from '@/components/faq';
 import { Footer } from '@/components/footer';
 
 export const metadata = {
-  title: 'Frily - 你的 AI 生产力伙伴',
-  description: '智能对话 · 文件操作 · 定时提醒 · 本地运行。Frily 是为 macOS 设计的智能 AI 助手，所有推理在本地运行，保护您的隐私。',
+  title: 'Frily — 把开发碎片变成 Build in Public 草稿',
+  description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成 Bluesky、即刻、小红书草稿。数据不离开你的 Mac。',
 };
 
 export default function Page() {
@@ -14,6 +17,9 @@ export default function Page() {
       <Navbar />
       <HeroSection />
       <FeaturesSection />
+      <HowItWorks />
+      <PricingSection />
+      <FaqSection />
       <Footer />
     </main>
   );
