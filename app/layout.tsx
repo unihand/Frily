@@ -15,12 +15,12 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'Frily — 把开发碎片变成 Build in Public 草稿',
-  description: '用本地 AI 将截图、剪贴板和 Git 提交转化为 Bluesky、即刻和小红书草稿。内容留在你的 Mac。',
-  keywords: 'Frily, Build in Public, 独立开发, macOS 本地 AI, Bluesky 草稿, 即刻, 小红书',
+  title: 'Frily — 把灵感变成多平台内容草稿',
+  description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成多平台内容草稿。数据不离开你的 Mac。',
+  keywords: 'Frily, 多平台内容草稿, macOS 本地 AI, Bluesky, 即刻, 小红书',
   openGraph: {
-    title: 'Frily — 把开发碎片变成 Build in Public 草稿',
-    description: '用本地 AI 将截图、剪贴板和 Git 提交转化为 Bluesky、即刻和小红书草稿。内容留在你的 Mac。',
+    title: 'Frily — 把灵感变成多平台内容草稿',
+    description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成多平台内容草稿。数据不离开你的 Mac。',
     url: 'https://www.frily.work',
     siteName: 'Frily',
     images: [
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Frily — 把开发碎片变成 Build in Public 草稿',
-    description: '用本地 AI 将截图、剪贴板和 Git 提交转化为 Bluesky、即刻和小红书草稿。内容留在你的 Mac。',
+    title: 'Frily — 把灵感变成多平台内容草稿',
+    description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成多平台内容草稿。数据不离开你的 Mac。',
     images: ['https://www.frily.work/og-image.jpg'],
   },
   // 👇 新增：规范链接，告诉搜索引擎哪个是主站
@@ -75,7 +75,7 @@ export default function RootLayout({
     name: 'Frily',
     alternateName: 'Frily AI 助手',
     description:
-        'Frily 将独立开发者的截图、剪贴板内容和 Git 提交，转化为适配 Bluesky、即刻和小红书的本地 AI 草稿。',
+        'Frily 将截图、剪贴板内容和 Git 提交，转化为适配 Bluesky、即刻和小红书的本地 AI 草稿。',
     applicationCategory: 'ProductivityApplication',
     operatingSystem: 'macOS 15+',
     offers: {

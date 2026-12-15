@@ -14,7 +14,7 @@ const plans = [
     name: 'Pro',
     price: '$29',
     term: '买断 · 或 $3.99/月',
-    description: '为持续创作准备的完整工具箱。',
+    description: '适合独立开发者与内容创作者。',
     features: ['无限次生成', '全部输入源（Git / 截图 / 剪贴板）', '后续 Pro 功能更新'],
     popular: true,
     cta: '下载后 App 内解锁',

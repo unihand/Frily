@@ -7,7 +7,7 @@ const questions = [
   },
   {
     question: '支持哪些平台？',
-    answer: '目前是 Bluesky、即刻、小红书。后续根据用户投票增加 X、Mastodon 等。',
+    answer: '当前支持 Bluesky、即刻、小红书。',
   },
   {
     question: '和 Postiz 有什么区别？',

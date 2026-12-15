@@ -15,8 +15,8 @@ const features = [
   },
   {
     icon: Share2,
-    title: '三平台草稿适配',
-    description: '一次生成，自动适配 Bluesky 极客风、即刻口语化、小红书情绪化文案。',
+    title: '多平台草稿适配',
+    description: '一次生成，自动适配 Bluesky、即刻、小红书等平台的语气与格式。',
     detail: '一个灵感 · 三种表达',
   },
 ];

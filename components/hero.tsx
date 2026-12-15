@@ -31,11 +31,10 @@ export function HeroSection() {
             专为 macOS 打造 <span aria-hidden="true">·</span> 本地 AI 驱动
           </div>
           <h1 className="mt-7 text-balance text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">
-            把开发碎片，变成
-            <span className="block text-foreground">全平台 Build in Public 草稿。</span>
+            把每一次灵感，变成全平台内容草稿。
           </h1>
           <p className="mt-6 max-w-3xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Frily 读取你的截图、剪贴板和 Git 提交，用本地 AI 生成 Bluesky、即刻、小红书三平台草稿。数据不离开你的 Mac。
+            Frily 读取你的截图、剪贴板和 Git 提交，用本地 AI 生成多平台草稿。数据不离开你的 Mac。
           </p>
           <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
             <a href={downloadUrl} target="_blank" rel="noreferrer" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto">
