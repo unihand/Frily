@@ -31,10 +31,10 @@ export function HeroSection() {
             专为 macOS 打造 <span aria-hidden="true">·</span> 本地 AI 驱动
           </div>
           <h1 className="mt-7 text-balance text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">
-            把每一次灵感，变成全平台内容草稿。
+            把每一次灵感，变成全平台内容文案。
           </h1>
           <p className="mt-6 max-w-3xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Frily 读取你的截图、剪贴板和 Git 提交，用本地 AI 生成多平台草稿。数据不离开你的 Mac。
+            Frily 读取你的截图、剪贴板和 Git 提交，用本地 AI 生成多平台文案。数据不离开你的 Mac。
           </p>
           <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
             <a href={downloadUrl} target="_blank" rel="noreferrer" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto">
@@ -59,7 +59,7 @@ export function HeroSection() {
             </div>
             <div className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
               <Sparkles aria-hidden="true" className="size-3.5 text-foreground" />
-              Frily · 本地草稿工作区
+              Frily · 本地文案工作区
             </div>
             <span className="hidden text-xs text-muted-foreground sm:block">本地生成</span>
           </div>
@@ -68,7 +68,7 @@ export function HeroSection() {
             <div className="rounded-xl border border-foreground/10 bg-card p-4 sm:p-5">
               <div className="flex items-center justify-between gap-3">
                 <h2 className="text-sm font-semibold">输入灵感</h2>
-                <span className="rounded-full bg-muted px-2.5 py-1 text-[11px] font-medium text-foreground">草稿模式</span>
+                <span className="rounded-full bg-muted px-2.5 py-1 text-[11px] font-medium text-foreground">文案模式</span>
               </div>
               <div className="mt-4 min-h-28 rounded-lg border border-foreground/10 bg-card p-3 text-sm leading-relaxed text-muted-foreground">
                 今天把 Frily 的 UI 骨架跑通了
@@ -95,7 +95,7 @@ export function HeroSection() {
                   <p className="mt-4 flex-1 text-sm leading-relaxed text-foreground/80">{draft.copy}</p>
                   <div className="mt-4 flex items-center justify-between border-t border-foreground/10 pt-3 text-xs text-muted-foreground">
                     <span>已生成</span>
-                    <span className="font-medium text-foreground">复制草稿</span>
+                    <span className="font-medium text-foreground">复制文案</span>
                   </div>
                 </article>
               ))}

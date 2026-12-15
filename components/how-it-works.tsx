@@ -3,7 +3,7 @@ import { Clipboard, Cpu, Copy } from 'lucide-react';
 const steps = [
   { number: '01', icon: Clipboard, title: '捕获灵感', description: '粘贴代码、读取 Git，或直接截屏。' },
   { number: '02', icon: Cpu, title: '本地生成', description: 'Gemma 模型在 Mac 上推理，零 API 费用。' },
-  { number: '03', icon: Copy, title: '复制发布', description: '一键复制三平台草稿，粘贴到对应 App 即发。' },
+  { number: '03', icon: Copy, title: '复制发布', description: '一键复制三平台文案，粘贴到对应 App 即发。' },
 ];
 
 export function HowItWorks() {

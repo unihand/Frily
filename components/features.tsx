@@ -10,12 +10,12 @@ const features = [
   {
     icon: ScanText,
     title: '截图 OCR 识别',
-    description: '刷到好帖截个图，本地 Vision 框架识别中英文文字，直接进草稿箱。',
+    description: '刷到好帖截个图，本地 Vision 框架识别中英文文字，直接进文案箱。',
     detail: 'macOS Vision · 本地识别',
   },
   {
     icon: Share2,
-    title: '多平台草稿适配',
+    title: '多平台文案适配',
     description: '一次生成，自动适配 Bluesky、即刻、小红书等平台的语气与格式。',
     detail: '一个灵感 · 三种表达',
   },

@@ -8,8 +8,8 @@ import { CapabilitiesSection } from '@/components/capabilities';
 import { Footer } from '@/components/footer';
 
 export const metadata = {
-  title: 'Frily — 把灵感变成多平台内容草稿',
-  description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成多平台草稿。数据不离开你的 Mac。',
+  title: 'Frily — 把灵感变成多平台内容文案',
+  description: 'Frily 读取截图、剪贴板和 Git 提交，用本地 AI 生成多平台文案。数据不离开你的 Mac。',
 };
 
 export default function Page() {
