@@ -8,8 +8,8 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="px-5 py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-7xl">
+    <section id="how-it-works" className="px-8 py-24">
+      <div className="mx-auto max-w-[980px]">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">简单到刚刚好</p>
           <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">三步，30 秒出稿。</h2>
@@ -18,7 +18,7 @@ export function HowItWorks() {
           {steps.map((step) => {
             const Icon = step.icon;
             return (
-              <article key={step.number} className="relative rounded-2xl border border-foreground/10 bg-card p-6 sm:p-8">
+              <article key={step.number} className="relative rounded-2xl border border-border bg-card p-6 sm:p-8">
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-4xl font-medium tracking-tight text-primary/80">{step.number}</span>
                   <Icon aria-hidden="true" className="size-5 text-muted-foreground" />

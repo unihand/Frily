@@ -16,8 +16,8 @@ export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-foreground/10 bg-background/90 backdrop-blur-xl">
-      <nav aria-label="主导航" className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+    <header className="sticky top-0 z-50 bg-background/90 backdrop-blur-xl">
+      <nav aria-label="主导航" className="mx-auto flex max-w-[980px] items-center justify-between px-8 py-4">
         <a href="#top" className="flex items-center gap-2.5" aria-label="Frily 首页">
           <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
             <Sparkles aria-hidden="true" className="size-5" />
@@ -57,8 +57,8 @@ export function Navbar() {
       </nav>
 
       {menuOpen && (
-        <div className="border-t border-foreground/10 bg-background px-5 py-4 md:hidden">
-          <div className="mx-auto flex max-w-7xl flex-col gap-1">
+        <div className="border-t border-border bg-background px-8 py-4 md:hidden">
+          <div className="mx-auto flex max-w-[980px] flex-col gap-1">
             {links.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-foreground/5 hover:text-foreground">
                 {link.label}

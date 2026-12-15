@@ -23,16 +23,16 @@ const drafts = [
 
 export function HeroSection() {
   return (
-    <section id="top" className="overflow-hidden px-5 pb-20 pt-16 sm:pt-20 lg:px-8 lg:pb-28 lg:pt-24">
-      <div className="mx-auto max-w-7xl">
+    <section id="top" className="overflow-hidden px-8 py-24">
+      <div className="mx-auto max-w-[980px]">
         <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-foreground/10 bg-card px-4 py-2 text-sm font-medium text-muted-foreground shadow-sm">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-muted px-4 py-2 text-sm font-medium text-muted-foreground shadow-sm">
             <span className="size-2 rounded-full bg-primary" />
             专为 macOS 打造 <span aria-hidden="true">·</span> 本地 AI 驱动
           </div>
           <h1 className="mt-7 text-balance text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">
             把开发碎片，变成
-            <span className="block text-primary">全平台 Build in Public 草稿。</span>
+            <span className="block text-foreground">全平台 Build in Public 草稿。</span>
           </h1>
           <p className="mt-6 max-w-3xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
             Frily 读取你的截图、剪贴板和 Git 提交，用本地 AI 生成 Bluesky、即刻、小红书三平台草稿。数据不离开你的 Mac。
@@ -51,7 +51,7 @@ export function HeroSection() {
           <p className="mt-4 text-sm text-muted-foreground">免费版每天 3 次 <span aria-hidden="true">·</span> Pro $29 买断 / $3.99/月</p>
         </div>
 
-        <div className="mx-auto mt-14 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-card shadow-[0_24px_80px_-32px_rgba(29,36,51,0.28)] sm:mt-16">
+        <div className="mx-auto mt-14 max-w-[980px] overflow-hidden rounded-2xl border border-border bg-card shadow-[0_24px_80px_-32px_rgba(17,17,17,0.16)] sm:mt-16">
           <div className="flex items-center justify-between border-b border-foreground/10 px-4 py-3 sm:px-6">
             <div className="flex items-center gap-2" aria-hidden="true">
               <span className="size-2.5 rounded-full bg-foreground/20" />
@@ -59,17 +59,17 @@ export function HeroSection() {
               <span className="size-2.5 rounded-full bg-foreground/20" />
             </div>
             <div className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
-              <Sparkles aria-hidden="true" className="size-3.5 text-primary" />
+              <Sparkles aria-hidden="true" className="size-3.5 text-foreground" />
               Frily · 本地草稿工作区
             </div>
             <span className="hidden text-xs text-muted-foreground sm:block">本地生成</span>
           </div>
 
           <div className="grid gap-4 p-4 sm:p-6 lg:grid-cols-[0.82fr_2fr]">
-            <div className="rounded-xl border border-foreground/10 bg-background p-4 sm:p-5">
+            <div className="rounded-xl border border-foreground/10 bg-card p-4 sm:p-5">
               <div className="flex items-center justify-between gap-3">
                 <h2 className="text-sm font-semibold">输入灵感</h2>
-                <span className="rounded-full bg-primary/10 px-2.5 py-1 text-[11px] font-medium text-primary">草稿模式</span>
+                <span className="rounded-full bg-muted px-2.5 py-1 text-[11px] font-medium text-foreground">草稿模式</span>
               </div>
               <div className="mt-4 min-h-28 rounded-lg border border-foreground/10 bg-card p-3 text-sm leading-relaxed text-muted-foreground">
                 今天把 Frily 的 UI 骨架跑通了
@@ -80,14 +80,14 @@ export function HeroSection() {
                 <InputChip icon={<ImageIcon aria-hidden="true" className="size-3.5" />} label="截图" />
               </div>
               <div className="mt-5 flex items-center gap-2 border-t border-foreground/10 pt-4 text-xs text-muted-foreground">
-                <span className="flex size-5 items-center justify-center rounded-full bg-primary/10 text-primary"><Check aria-hidden="true" className="size-3" /></span>
+                <span className="flex size-5 items-center justify-center rounded-full bg-primary/10 text-foreground"><Check aria-hidden="true" className="size-3" /></span>
                 内容仅在此 Mac 处理
               </div>
             </div>
 
             <div className="grid gap-3 md:grid-cols-3">
               {drafts.map((draft) => (
-                <article key={draft.platform} className="flex flex-col rounded-xl border border-foreground/10 bg-background p-4">
+                <article key={draft.platform} className="flex flex-col rounded-xl border border-foreground/10 bg-card p-4">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-sm font-semibold">{draft.platform}</span>
                     <ArrowRight aria-hidden="true" className="size-3.5 text-muted-foreground" />
@@ -96,7 +96,7 @@ export function HeroSection() {
                   <p className="mt-4 flex-1 text-sm leading-relaxed text-foreground/80">{draft.copy}</p>
                   <div className="mt-4 flex items-center justify-between border-t border-foreground/10 pt-3 text-xs text-muted-foreground">
                     <span>已生成</span>
-                    <span className="font-medium text-primary">复制草稿</span>
+                    <span className="font-medium text-foreground">复制草稿</span>
                   </div>
                 </article>
               ))}
@@ -110,7 +110,7 @@ export function HeroSection() {
 }
 
 function InputChip({ icon, label }: { icon: ReactNode; label: string }) {
-  return <span className="inline-flex items-center gap-1.5 rounded-md border border-foreground/10 bg-card px-2.5 py-1.5 text-xs font-medium text-muted-foreground">{icon}{label}</span>;
+  return <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-muted px-2.5 py-1.5 text-xs font-medium text-muted-foreground">{icon}{label}</span>;
 }
 
 function AppleMark() {

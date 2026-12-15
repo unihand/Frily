@@ -25,8 +25,8 @@ const downloadUrl = 'https://apps.apple.com/cn/app/frily/id6779304997';
 
 export function PricingSection() {
   return (
-    <section id="pricing" className="border-y border-foreground/10 bg-card px-5 py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-5xl">
+    <section id="pricing" className="px-8 py-24">
+      <div className="mx-auto max-w-[980px]">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">清楚透明，没有意外</p>
           <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">价格透明，简单安心。</h2>
@@ -34,15 +34,15 @@ export function PricingSection() {
         </div>
         <div className="mx-auto mt-10 grid max-w-4xl gap-5 md:grid-cols-2">
           {plans.map((plan) => (
-            <article key={plan.name} className={`relative flex flex-col rounded-2xl border bg-background p-6 sm:p-8 ${plan.popular ? 'border-primary shadow-lg shadow-primary/10' : 'border-foreground/10'}`}>
-              {plan.popular && <span className="absolute -top-3 right-6 inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground"><Sparkles aria-hidden="true" className="size-3" />最受欢迎</span>}
+            <article key={plan.name} className={`relative flex flex-col rounded-2xl border bg-card p-6 sm:p-8 ${plan.popular ? 'border-foreground/30 shadow-lg shadow-foreground/5' : 'border-border'}`}>
+              {plan.popular && <span className="absolute -top-3 right-6 inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-xs font-semibold text-foreground"><Sparkles aria-hidden="true" className="size-3" />最受欢迎</span>}
               <h3 className="text-lg font-semibold">{plan.name}</h3>
               <p className="mt-6 flex items-baseline gap-2"><span className="text-5xl font-semibold tracking-tight">{plan.price}</span><span className="text-sm text-muted-foreground">{plan.term}</span></p>
               <p className="mt-3 text-sm text-muted-foreground">{plan.description}</p>
               <ul className="mt-7 flex flex-col gap-3 border-t border-foreground/10 pt-6">
                 {plan.features.map((feature) => <li key={feature} className="flex items-start gap-3 text-sm"><Check aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-primary" /><span>{feature}</span></li>)}
               </ul>
-              <a href={downloadUrl} target="_blank" rel="noreferrer" className={`mt-8 inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${plan.popular ? 'bg-primary text-primary-foreground hover:opacity-90' : 'border border-foreground/15 text-foreground hover:border-foreground/40 hover:bg-foreground/5'}`}>
+              <a href={downloadUrl} target="_blank" rel="noreferrer" className={`mt-8 inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${plan.popular ? 'bg-primary text-primary-foreground hover:opacity-90' : 'border border-border bg-card text-foreground hover:border-foreground/40 hover:bg-muted'}`}>
                 {plan.cta}
               </a>
             </article>

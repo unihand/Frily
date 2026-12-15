@@ -5,8 +5,8 @@ const capabilities = ['幻灯片引擎', '新闻简报', '文件操作', '网页
 
 export function Footer() {
   return (
-    <footer className="border-t border-foreground/10 bg-card px-5 py-10 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+    <footer className="px-8 py-12">
+      <div className="mx-auto max-w-[980px]">
         <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-center">
           <a href="#top" className="flex items-center gap-2.5" aria-label="Frily 首页">
             <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground"><Sparkles aria-hidden="true" className="size-5" /></span>

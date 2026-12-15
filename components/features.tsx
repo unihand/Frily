@@ -23,8 +23,8 @@ const features = [
 
 export function FeaturesSection() {
   return (
-    <section id="features" className="border-y border-foreground/10 bg-card px-5 py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-7xl">
+    <section id="features" className="px-8 py-24">
+      <div className="mx-auto max-w-[980px]">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">少一点切换，多一点创作</p>
           <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">你知道该发帖，但你就是没时间发。</h2>
@@ -33,8 +33,8 @@ export function FeaturesSection() {
           {features.map((feature) => {
             const Icon = feature.icon;
             return (
-              <article key={feature.title} className="group rounded-2xl border border-foreground/10 bg-background p-6 transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 sm:p-7">
-                <div className="flex size-11 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+              <article key={feature.title} className="group rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:border-foreground/20 hover:shadow-lg hover:shadow-foreground/5 sm:p-7">
+                <div className="flex size-11 items-center justify-center rounded-xl bg-muted text-foreground transition-colors group-hover:bg-foreground group-hover:text-background">
                   <Icon aria-hidden="true" className="size-5" />
                 </div>
                 <h3 className="mt-6 text-lg font-semibold tracking-tight">{feature.title}</h3>

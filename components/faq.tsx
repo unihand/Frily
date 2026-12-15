@@ -21,8 +21,8 @@ const questions = [
 
 export function FaqSection() {
   return (
-    <section id="faq" className="px-5 py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+    <section id="faq" className="px-8 py-24">
+      <div className="mx-auto grid max-w-[980px] gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">FAQ</p>
           <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">你可能还想了解这些。</h2>
