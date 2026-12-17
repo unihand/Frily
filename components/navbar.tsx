@@ -19,7 +19,7 @@ const links = {
   ],
 };
 
-const downloadUrl = 'https://apps.apple.com/cn/app/frily/id6779304997';
+const downloadUrl = 'https://dl.frily.work/Frily.dmg';
 
 function LanguageToggle({ language, setLanguage }: { language: Language; setLanguage: (language: Language) => void }) {
   return (

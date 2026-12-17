@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import { ArrowDown, ArrowRight, Check, Clipboard, Code2, Download, Image as ImageIcon, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/components/language-provider';
 
-const downloadUrl = 'https://apps.apple.com/cn/app/frily/id6779304997';
+const downloadUrl = 'https://dl.frily.work/Frily.dmg';
 
 export function HeroSection() {
   const { language } = useLanguage();

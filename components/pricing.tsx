@@ -3,7 +3,8 @@
 import { Check, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/components/language-provider';
 
-const downloadUrl = 'https://apps.apple.com/cn/app/frily/id6779304997';
+const freeDownloadUrl = 'https://dl.frily.work/Frily.dmg';
+const proDownloadUrl = 'https://apps.apple.com/cn/app/frily/id6779304997';
 
 export function PricingSection() {
   const { language } = useLanguage();
@@ -38,7 +39,7 @@ export function PricingSection() {
               <ul className="mt-7 flex flex-col gap-3 border-t border-foreground/10 pt-6">
                 {plan.features.map((feature) => <li key={feature} className="flex items-start gap-3 text-sm"><Check aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-primary" /><span>{feature}</span></li>)}
               </ul>
-              <a href={downloadUrl} target="_blank" rel="noreferrer" className={`mt-auto inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${plan.popular ? 'bg-primary text-primary-foreground hover:opacity-90' : 'border border-border bg-card text-foreground hover:border-foreground/40 hover:bg-muted'}`}>
+              <a href={plan.price === '$0' ? freeDownloadUrl : proDownloadUrl} target="_blank" rel="noreferrer" className={`mt-auto inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${plan.popular ? 'bg-primary text-primary-foreground hover:opacity-90' : 'border border-border bg-card text-foreground hover:border-foreground/40 hover:bg-muted'}`}>
                 {plan.cta}
               </a>
             </article>
