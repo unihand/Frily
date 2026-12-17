@@ -1,23 +1,50 @@
+'use client';
+
 import Link from 'next/link';
-import { Sparkles } from 'lucide-react';
+import { Mail, Sparkles } from 'lucide-react';
+import { useLanguage } from '@/components/language-provider';
 
 export function Footer() {
+  const { language } = useLanguage();
+  const english = language === 'en';
+
   return (
     <footer className="px-8 py-12">
       <div className="mx-auto max-w-[980px]">
-        <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-center">
-          <a href="#top" className="flex items-center gap-2.5" aria-label="Frily 首页">
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground"><Sparkles aria-hidden="true" className="size-5" /></span>
-            <span className="font-semibold tracking-tight">Frily</span>
-            <span className="ml-2 text-xs text-muted-foreground">© 2026 Frily · 原生 macOS 构建</span>
-          </a>
-          <nav aria-label="页脚导航" className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-muted-foreground">
-            <a href="mailto:hello@frily.work" className="transition-colors hover:text-foreground">支持邮箱</a>
-            <Link href="/blog" className="transition-colors hover:text-foreground">更新日志</Link>
-            <Link href="/privacy" className="transition-colors hover:text-foreground">隐私政策</Link>
-            <span aria-label="语言：中文">EN / 中文</span>
-          </nav>
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <a href="#top" className="flex items-center gap-2.5" aria-label={english ? 'Frily home' : 'Frily 首页'}>
+              <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground"><Sparkles aria-hidden="true" className="size-5" /></span>
+              <span className="font-semibold tracking-tight">Frily</span>
+            </a>
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{english ? '© Zhangshang Hulian (Beijing) Information Technology Co., Ltd.' : '© 掌上互联（北京）信息技术有限公司'}</p>
+          </div>
+          <div>
+            <h2 className="text-sm font-semibold text-foreground">{english ? 'Legal' : '法律条款'}</h2>
+            <nav aria-label={english ? 'Legal links' : '法律条款'} className="mt-4 flex flex-col items-start gap-3 text-sm text-muted-foreground">
+              <Link href="/privacy" className="transition-colors hover:text-foreground">{english ? 'Privacy Policy' : '隐私政策'}</Link>
+              <Link href="/terms" className="transition-colors hover:text-foreground">{english ? 'Terms of Service' : '服务条款'}</Link>
+            </nav>
+          </div>
+          <div>
+            <h2 className="text-sm font-semibold text-foreground">{english ? 'Resources' : '资源'}</h2>
+            <nav aria-label={english ? 'Resources' : '资源'} className="mt-4 flex flex-col items-start gap-3 text-sm text-muted-foreground">
+              <a href="#faq" className="transition-colors hover:text-foreground">{english ? 'FAQ' : '常见问题'}</a>
+              <a href="#how-it-works" className="transition-colors hover:text-foreground">{english ? 'User Guide' : '使用指南'}</a>
+              <Link href="/blog" className="transition-colors hover:text-foreground">{english ? 'Blog' : '官方博客'}</Link>
+            </nav>
+          </div>
+          <div>
+            <h2 className="text-sm font-semibold text-foreground">{english ? 'Contact Us' : '联系我们'}</h2>
+            <a href="mailto:hello@frily.work" className="mt-4 inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
+              <Mail aria-hidden="true" className="size-4" />
+              hello@frily.work
+            </a>
+          </div>
         </div>
+        <p className="mt-8 border-t border-foreground/10 pt-6 text-center text-xs leading-relaxed text-muted-foreground">
+          {english ? 'Frily is your Mac AI assistant. Everything runs locally to protect your privacy.' : 'Frily 是您的 Mac 智能助手。所有功能均在本地运行，保护您的隐私。'}
+        </p>
       </div>
     </footer>
   );

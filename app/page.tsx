@@ -1,3 +1,4 @@
+import { LanguageProvider } from '@/components/language-provider';
 import { Navbar } from '@/components/navbar';
 import { HeroSection } from '@/components/hero';
 import { FeaturesSection } from '@/components/features';
@@ -14,15 +15,17 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <main className="bg-background">
-      <Navbar />
-      <HeroSection />
-      <FeaturesSection />
-      <HowItWorks />
-      <PricingSection />
-      <FaqSection />
-      <CapabilitiesSection />
-      <Footer />
-    </main>
+    <LanguageProvider>
+      <main className="bg-background">
+        <Navbar />
+        <HeroSection />
+        <FeaturesSection />
+        <HowItWorks />
+        <PricingSection />
+        <FaqSection />
+        <CapabilitiesSection />
+        <Footer />
+      </main>
+    </LanguageProvider>
   );
 }
