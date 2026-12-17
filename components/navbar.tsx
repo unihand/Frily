@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowUpRight, Menu, Sparkles, X } from 'lucide-react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { useLanguage, type Language } from '@/components/language-provider';
 
 const links = {
@@ -45,9 +45,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 bg-background/90 backdrop-blur-xl">
       <nav aria-label={language === 'en' ? 'Main navigation' : '主导航'} className="mx-auto flex max-w-[980px] items-center justify-between px-8 py-4">
         <a href="#top" className="flex items-center gap-2.5" aria-label={language === 'en' ? 'Frily home' : 'Frily 首页'}>
-          <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-            <Sparkles aria-hidden="true" className="size-5" />
-          </span>
+          <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mac_256-FNNvN2olCPGJD08E3HdiGWdgI0Pfb8.png" alt="" aria-hidden="true" className="size-9 rounded-xl object-cover" />
           <span className="text-lg font-semibold tracking-tight">Frily</span>
         </a>
 

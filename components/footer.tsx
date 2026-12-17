@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Mail, Sparkles } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { useLanguage } from '@/components/language-provider';
 
 export function Footer() {
@@ -14,7 +14,7 @@ export function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <a href="#top" className="flex items-center gap-2.5" aria-label={english ? 'Frily home' : 'Frily 首页'}>
-              <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground"><Sparkles aria-hidden="true" className="size-5" /></span>
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mac_256-FNNvN2olCPGJD08E3HdiGWdgI0Pfb8.png" alt="" aria-hidden="true" className="size-9 rounded-xl object-cover" />
               <span className="font-semibold tracking-tight">Frily</span>
             </a>
             <p className="mt-4 text-xs leading-relaxed text-muted-foreground">{english ? '© Zhangshang Hulian (Beijing) Information Technology Co., Ltd.' : '© 掌上互联（北京）信息技术有限公司'}</p>
